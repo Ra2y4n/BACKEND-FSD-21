@@ -1,0 +1,10 @@
+{
+  "name": "experiment-01-events",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "part-1": "node custom-events.js",
+    "part-2": "node dom-events.js",
+    "part-3": "node event-loop.js"
+  }
+}
